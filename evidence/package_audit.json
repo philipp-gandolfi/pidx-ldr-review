@@ -1,0 +1,88 @@
+{
+  "archive_sha256": "b630d48969f98158e244f9a0cbec6992c0a1f69f6b659b5cb271d434d16ca68d",
+  "file_count": 51,
+  "xml_count": 14,
+  "schematron_files": [],
+  "xml_samples": [
+    {
+      "file": "XSD Definitions and Diagrams/LDR Structure Generic Samples/LoadingDeliveryReceipt - All Elements.xml",
+      "well_formed": true,
+      "posting_types": [
+        "00"
+      ]
+    },
+    {
+      "file": "XSD Definitions and Diagrams/LDR Structure Generic Samples/LoadingDeliveryReceipt - Mandatory Elements Only.xml",
+      "well_formed": true,
+      "posting_types": [
+        "00"
+      ]
+    },
+    {
+      "file": "XSD Definitions and Diagrams/PM Structure Generic Samples/PlannedMovement - All Elements01.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/PM Structure Generic Samples/PlannedMovement - Mandatory Elements Only01.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/PM Structure Generic Samples/PlannedMovementResponse - All Elements01.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/PM Structure Generic Samples/PlannedMovementResponse - Mandatory Elements Only01.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/PIDXBOL-All Elements.xml",
+      "well_formed": true,
+      "posting_types": [
+        "00"
+      ]
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/PIDXBOL-Mandatory.xml",
+      "well_formed": true,
+      "posting_types": [
+        "00"
+      ]
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/PIDXBOLResponse-All Elements.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/PIDXBOLResponse-Mandatory.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/RightToLift-Reqeust - Mandatory.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/RightToLift-Reqeust-All Elements.xml",
+      "well_formed": true,
+      "posting_types": []
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/RightToLift-Response- All Elements.xml",
+      "well_formed": true,
+      "posting_types": [
+        "00"
+      ]
+    },
+    {
+      "file": "XSD Definitions and Diagrams/RTL Structure Generic Samples/RightToLift-Response- Mandatory.xml",
+      "well_formed": true,
+      "posting_types": []
+    }
+  ]
+}

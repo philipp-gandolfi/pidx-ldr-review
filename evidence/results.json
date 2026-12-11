@@ -1,0 +1,179 @@
+[
+  {
+    "case": "normal",
+    "expected": "pass",
+    "actual": "pass",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "reversal",
+    "expected": "pass",
+    "actual": "pass",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-REVERSAL",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "correction",
+    "expected": "pass",
+    "actual": "pass",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-CORRECTION",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "physical_return",
+    "expected": "review",
+    "actual": "review",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-RETURN",
+        "status": "review"
+      }
+    ]
+  },
+  {
+    "case": "negative_normal",
+    "expected": "fail",
+    "actual": "fail",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "negative_reversal",
+    "expected": "fail",
+    "actual": "fail",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "fail"
+      },
+      {
+        "rule": "LDR-REVERSAL",
+        "status": "pass"
+      }
+    ]
+  },
+  {
+    "case": "wrong_bol_reversal",
+    "expected": "fail",
+    "actual": "fail",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-REVERSAL",
+        "status": "fail"
+      }
+    ]
+  },
+  {
+    "case": "zero_quantity",
+    "expected": "review",
+    "actual": "review",
+    "test_passed": true,
+    "xsd": "pass",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      },
+      {
+        "rule": "LDR-ZERO",
+        "status": "review"
+      }
+    ]
+  },
+  {
+    "case": "invalid_type",
+    "expected": "fail",
+    "actual": "fail",
+    "test_passed": true,
+    "xsd": "fail",
+    "rules": [
+      {
+        "rule": "LDR-TYPE",
+        "status": "fail"
+      },
+      {
+        "rule": "LDR-QTY",
+        "status": "pass"
+      }
+    ]
+  }
+]
